@@ -31,3 +31,27 @@ A lightweight, local-first **Windows 10 & 11 hardware monitor, secondary-screen 
 ```powershell
 # Install Aura Pro via WinGet
 winget install --id MFaheemKhan.AuraPro -e
+```
+
+🔗 [Official Website](https://www.auraproapp.com/) · [Releases & Docs](https://github.com/M-FaheemKhan/aura-pro) · [Microsoft Store](https://apps.microsoft.com/detail/9N6H28S1TZHR)
+
+---
+
+### Tech Stack & Tools
+
+| Area | Tools & Technologies |
+| :--- | :--- |
+| **Web & 3D** | React, Three.js, Vite, Tailwind CSS, Node.js, Cloudflare |
+| **Desktop & Shipping** | Windows 10/11 Telemetry & Packaging, Microsoft Store, WinGet, Polar |
+| **Fintech & Risk Ops** | Salesforce, Redash, Plaid, Google Workspace, KCS |
+| **Focus Areas** | Product Design (UI/UX), Workflow Automation, Practical AI |
+
+---
+
+### Connect
+
+Always happy to connect with people working in fintech, credit risk, and operations—or fellow independent builders shipping desktop and web tools.
+
+- **LinkedIn:** [linkedin.com/in/m-faheemkhan](https://www.linkedin.com/in/m-faheemkhan)
+- **Product Website:** [auraproapp.com](https://www.auraproapp.com/)
+- **Instagram:** [@m._.faheemkhan](https://www.instagram.com/m._.faheemkhan/)
