@@ -35,7 +35,7 @@ A lightweight, local-first **Windows 10 & 11 hardware monitor, PC case sensor pa
   </picture>
 </a>
 
-- **Telemetry & Design:** 18 live sensors, 12 curated themes, 4 gauge styles, and dedicated layouts for secondary stats screens (`1920×480`, `1920×160`, `480×1920`).
+- **Telemetry & Design:** 18 live sensors, 12 curated themes, 4 gauge styles, and dedicated layouts for secondary stats screens (`1920×420`, `1920×160`, `480×1920`).
 - **Built for Gaming:** Floating Mini/Pill overlays and click-through Ghost Mode (`Ctrl + Shift + G`) with under 1% idle CPU.
 - **Local-First & Independently Shipped:** Zero accounts or usage tracking. Distributed across the **Microsoft Store**, **GitHub Releases**, and **WinGet**, with licensing via Polar.
 
@@ -44,7 +44,7 @@ A lightweight, local-first **Windows 10 & 11 hardware monitor, PC case sensor pa
 winget install --id MFaheemKhan.AuraPro -e
 ```
 
-[Official Website](https://www.auraproapp.com/) · [Releases & Docs](https://github.com/M-FaheemKhan/aura-pro) · [Microsoft Store](https://apps.microsoft.com/detail/9N6H28S1TZHR)
+[Official Website](https://www.auraproapp.com/) · [▶ 30s Video Tour](https://www.youtube.com/shorts/gxVckSxEfCk) · [Releases & Docs](https://github.com/M-FaheemKhan/aura-pro) · [Microsoft Store](https://apps.microsoft.com/detail/9N6H28S1TZHR)
 
 ---
 
