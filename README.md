@@ -1,29 +1,33 @@
 # Hi, I'm M. Faheem Khan
 
-I work in fintech risk and operations, and build independent software products alongside my professional career. I enjoy taking practical problems, turning them into useful tools, and seeing projects through from an idea to a published product.
+**Fintech & Credit Risk Operations | Independent Software Builder | Creator of Aura Pro**  
+Based in Islamabad, Pakistan
 
-## Featured project
+[![Website](https://img.shields.io/badge/Aura_Pro-auraproapp.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.auraproapp.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-m--faheemkhan-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/m-faheemkhan)
+[![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Aura_Pro-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://apps.microsoft.com/detail/9N6H28S1TZHR)
+[![WinGet](https://img.shields.io/badge/WinGet-MFaheemKhan.AuraPro-107C10?style=for-the-badge&logo=windows-terminal&logoColor=white)](https://github.com/microsoft/winget-pkgs/pull/494605)
+[![Instagram](https://img.shields.io/badge/Instagram-m._.faheemkhan-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/m._.faheemkhan/)
 
-### [Aura Pro](https://www.auraproapp.com/)
+---
 
-Aura Pro is a Windows 10 and 11 hardware monitoring dashboard, secondary-screen sensor panel, and floating gaming overlay. It brings system information such as CPU, GPU, memory, storage, network activity, and supported in-game FPS readings into a clean, customizable interface.
+### About Me
 
-- [Visit the website](https://www.auraproapp.com/)
-- [View the source code](https://github.com/M-FaheemKhan/aura-pro)
-- [Get it from the Microsoft Store](https://apps.microsoft.com/detail/9N6H28S1TZHR)
+I have nearly 10 years of experience across fintech risk, commercial credit and collections, technical support, knowledge management (KCS), vendor relations, and telecom operations. Currently, I work in **Cards Risk** at **Motive**, supporting a U.S. corporate credit card portfolio.
 
-## Professional background
+Alongside my corporate career, I independently design, build, and ship software products—focusing on clean interfaces, low resource usage, and solving practical everyday problems end-to-end.
 
-My experience includes fintech risk, credit and collections, technical support, knowledge management, vendor relations, and telecom operations. That mix has given me a practical perspective on business needs, customer problems, and the importance of reliable tools.
+---
 
-## What I'm interested in
+### Featured Product — [Aura Pro](https://www.auraproapp.com/)
 
-- Building useful desktop and software products
-- Software development and product design
-- Workflow automation and practical uses of AI
-- Fintech, credit risk, and business operations
+A lightweight, local-first **Windows 10 & 11 hardware monitor, secondary-screen sensor panel, and click-through gaming FPS overlay**.
 
-## Connect
+- **Telemetry & Layouts:** 18 live sensors (CPU, GPU, RAM, storage, network, FPS) with 12 built-in themes and dedicated layouts for PC case stats screens.
+- **Built for Gaming:** Floating Mini Mode and click-through Ghost Mode with under 1% idle CPU usage.
+- **Local-First:** Telemetry runs locally with no account required and no usage tracking.
+- **End-to-End Distribution:** Independently built, packaged, and shipped across the **Microsoft Store**, **GitHub Releases**, and **Windows Package Manager (WinGet)**, with licensing via Polar.
 
-- [LinkedIn](https://www.linkedin.com/in/m-faheemkhan/)
-- [Aura Pro](https://www.auraproapp.com/)
+```powershell
+# Install Aura Pro via WinGet
+winget install --id MFaheemKhan.AuraPro -e
